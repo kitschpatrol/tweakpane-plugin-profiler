@@ -5,6 +5,22 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+Entries are drafted with LLM assistance via [Chagent](https://github.com/kitschpatrol/chagent).
+
+## [0.4.2-fork.3] - 2026-12-03
+
+### Documentation
+
+- Simplify the README’s guidance on unsolicited pull requests and explain how `chagent` maintains the changelog.
+
+### Maintenance
+
+- Update `chagent` to 0.9.0 and `@kitschpatrol/shared-config` to 8.15.0, adopt Stylelint 18 with its matching SCSS config, and refresh Sass, Vite, and Vitest ([#1](https://github.com/kitschpatrol/tweakpane-plugin-profiler/pull/1)).
+- Use shared ESLint, CSpell, and Knip defaults in place of redundant local ignores and spelling dictionary entries.
+- Update the pinned pnpm version to 12.25.1 and exempt `chagent` 0.9.0 from pnpm’s minimum release age.
+- Add `.claude/skills` to pnpm’s skill directories.
+- Update the pinned GitHub Actions for CI, automated dependency updates, fork maintenance, release creation, and repository metadata sync.
+
 ## [0.4.2-fork.2] - 2026-11-11
 
 ### Added
@@ -216,3 +232,4 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 [0.4.2-beta.3]: https://github.com/kitschpatrol/tweakpane-plugin-profiler/compare/0.4.2-beta.2...0.4.2-beta.3
 [0.4.2-fork.1]: https://github.com/kitschpatrol/tweakpane-plugin-profiler/compare/0.4.2-beta.3...0.4.2-fork.1
 [0.4.2-fork.2]: https://github.com/kitschpatrol/tweakpane-plugin-profiler/compare/0.4.2-fork.1...0.4.2-fork.2
+[0.4.2-fork.3]: https://github.com/kitschpatrol/tweakpane-plugin-profiler/compare/0.4.2-fork.2...0.4.2-fork.3
