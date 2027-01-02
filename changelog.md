@@ -7,6 +7,17 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 Entries are drafted with LLM assistance via [Chagent](https://github.com/kitschpatrol/chagent).
 
+## [0.4.2-fork.4] - 2027-01-02
+
+### Maintenance
+
+- Update `chagent` to 0.11.0 and `@kitschpatrol/shared-config` to 8.16.0, and refresh Vite ([#2](https://github.com/kitschpatrol/tweakpane-plugin-profiler/pull/2)).
+- Update `tsdown` and `@tsdown/css` to 0.23.13, reducing the size of both minified CDN builds without changing the unminified builds or type declarations.
+- Add an ESLint exception to preserve the published `css: string` declaration and avoid generating an extra shared CSS chunk.
+- Update the pinned pnpm version to 12.31.0 and remove the minimum release age exemption for `chagent` 0.9.0.
+- Update the pinned `kitschpatrol/github-action-release-changelog` action to v3.0.1.
+- Extend the copyright notice for fork modifications through 2027.
+
 ## [0.4.2-fork.3] - 2026-12-03
 
 ### Documentation
@@ -233,3 +244,4 @@ Entries are drafted with LLM assistance via [Chagent](https://github.com/kitschp
 [0.4.2-fork.1]: https://github.com/kitschpatrol/tweakpane-plugin-profiler/compare/0.4.2-beta.3...0.4.2-fork.1
 [0.4.2-fork.2]: https://github.com/kitschpatrol/tweakpane-plugin-profiler/compare/0.4.2-fork.1...0.4.2-fork.2
 [0.4.2-fork.3]: https://github.com/kitschpatrol/tweakpane-plugin-profiler/compare/0.4.2-fork.2...0.4.2-fork.3
+[0.4.2-fork.4]: https://github.com/kitschpatrol/tweakpane-plugin-profiler/compare/0.4.2-fork.3...0.4.2-fork.4
